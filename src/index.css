@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: Pixelify;
+    src: url(./assets/PixelifySans-VariableFont_wght.ttf);
+}
+
+/* body{
+    background-color:#cdcdcd;
+} */
