@@ -1,4 +1,4 @@
-import Header from "./header"
+import Header from "./Header"
 import Light_divs from "./Light_divs"
 import Screen from "./Screen"
 import Footer from "./Footer"
